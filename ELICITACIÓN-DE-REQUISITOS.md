@@ -8,7 +8,7 @@
 ***
 # REQUISITOS DEL SISTEMA
 ***
-## 1. Obtención De Requisitos
+## 1. [Obtención De Requisitos](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/Diagramas/PRACTICA%207-%20PRACTICA%20DE%20REQUISITOS..pdf)
 ### Para obtener los requisitos funcionales y no funcionales de nuestro sistema a desarrollar se optó por realizar entrevistas. Debido a que nuestros clientes potenciales son los arrendatarios y arrendadores se diseñaron dos guías, para conocer los requisitos y necesidades de ambos. Ambas guías se encuentran en el siguiente enlace.
 
 ### Una vez reunidos todos los requisitos procedemos a clasificarlos en requisitos de información, requisitos funcionales y requisitos no funcionales. Como se muestra en la siguiente lista.
@@ -33,7 +33,7 @@
 * Eficiencia.
 * Usabilidad.
 * Copias de seguridad.
-## 2. Elicitación De Los Requisitos
+## 2. [Elicitación De Los Requisitos](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/Diagramas/PRACTICA%208-%20ELICITACION%20DE%20REQUISITOS..pdf)
 ### De los requisitos anteriores se organizarán en la plantilla que proporciona el archivo _Metodología para la elicitación de requisitos de sistemas de software_. 
 ## 2.1. Requisitos De Información
 La siguiente imagen proporciona un ejemplo de un requisito de información ya licitado en la platilla.
@@ -58,18 +58,22 @@ La siguiente imagen proporciona un ejemplo de un requisito no funcional ya licit
 ***
 ### Un caso de uso es la descripción de una acción o actividad. Un diagrama de caso de uso es una descripción de las actividades que deberá realizar alguien o algo para llevar a cabo algún proceso. Los personajes o entidades que participarán en un diagrama de caso de uso se denominan actores. 
 
-La siguiente imagen corresponde al Diagrama de casos de uso del subsistema Gestión de clientes.
+La siguiente imagen corresponde al Diagrama de casos de uso del subsistema [Gestión de Clientes](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/Diagramas/TlaxRoon1.EAP)
 
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/Gestion%20de%20clientes%20o%20usuarios.PNG)
 
-La siguiente imagen corresponde al Diagrama de casos de uso del subsistema Gestión de cuartos o departamentos.
+Diagrama de casos de uso del subsistema Gestión de clientes.
+
+La siguiente imagen corresponde al Diagrama de casos de uso del subsistema [Gestión de cuartos o departamentos](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/Diagramas/tlax_Roon2.EAP).
 
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/Gestion%20de%20clientes%20o%20departamentos..PNG)
 
-La siguiente imagen corresponde al Diagrama de casos de uso del subsistema Gestión de búsquedas.
+Diagrama de casos de uso del subsistema Gestión de cuartos o departamentos.
+
+La siguiente imagen corresponde al Diagrama de casos de uso del subsistema [Gestión de búsquedas.](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/Diagramas/TlaxRoon3.EAP)
 
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/Gestion%20de%20busquedas.PNG)
-### En los siguientes enlaces se encuentran los archivos completos de:
-*** Requisitos y objetivos del sistema **
 
-*** Archivos de Enterprise Architect **
+Diagrama de casos de uso del subsistema Gestión de búsquedas.
+
+

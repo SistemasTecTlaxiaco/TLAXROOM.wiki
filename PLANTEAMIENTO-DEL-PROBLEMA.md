@@ -1,5 +1,5 @@
 
 ***
-:**PLANTEAMIENTO**:
+:--:**PLANTEAMIENTO**
 ***
 Actualmente se observa que en la Heroica ciudad de Tlaxiaco los anuncios para rentar un cuarto se encuentran en medios impresos como carteles, posters que en muchas ocasiones terminan dañados por el clima, incluso en plataformas como Facebook nos encontramos con anuncios de cuartos o departamentos que ya están rentados. Motivos por los cuales la búsqueda de un hogar se vuelve complicada y tediosa. Por lo tanto, la aplicación móvil Tlax-Room busca reunir en una sola plataforma todos los anuncios e información referente al arrendamiento de casas, departamentos o cuartos, para facilitar la búsqueda de un hogar, así mismo ofrece una búsqueda con filtros para encontrar el hogar de acuerdo a las necesidades de cada cliente ya sean por el costo de la mensualidad, lugar u otras características. Así mismo ofrece la opción de notificaciones para cuando un cuarto o departamento esté disponible.

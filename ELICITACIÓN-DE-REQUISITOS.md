@@ -86,3 +86,9 @@ La siguiente imagen corresponde al Diagrama de casos de uso del subsistema [Gest
 Fig. Diagrama de casos de uso del subsistema Gestión de búsquedas.
 
 
+***
+## Bibliografía
+
+Sitio web: https://www.uv.mx/personal/fcastaneda/files/2015/08/G_Capitulo_6_Ingenieria_de_Requerimientos.pdf
+Sitio web:
+

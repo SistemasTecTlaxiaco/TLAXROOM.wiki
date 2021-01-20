@@ -62,11 +62,14 @@ La siguiente imagen corresponde al Diagrama de casos de uso del subsistema Gesti
 
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/Gestion%20de%20clientes%20o%20usuarios.PNG)
 
-La siguiente imagen corresponde al Diagrama de casos de uso del subsistema Gestión de clientes o departamentos.
+La siguiente imagen corresponde al Diagrama de casos de uso del subsistema Gestión de cuartos o departamentos.
 
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/Gestion%20de%20clientes%20o%20departamentos..PNG)
 
 La siguiente imagen corresponde al Diagrama de casos de uso del subsistema Gestión de búsquedas.
 
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/Gestion%20de%20busquedas.PNG)
-### En el siguiente enlace se encuentra el documentos
+### En los siguientes enlaces se encuentran los archivos completos de:
+*** Requisitos y objetivos del sistema **
+
+*** Archivos de Enterprise Architect **

@@ -2,3 +2,16 @@
 ***
 # Diagramas de Secuencia
 ***
+
+### Un diagrama de secuencia tiene dos dimensiones, el eje vertical representa el tiempo y el eje horizontal los diferentes objetos. El tiempo avanza desde la parte superior del diagrama hacia la inferior. Normalmente, en relación al tiempo solo es importante la secuencia de los mensajes, sin embargo, en aplicaciones de tiempo real se podría introducir una escala en el eje vertical. Respecto a los objetos, es irrelevante el orden en que se representan, aunque su colocación debería poseer la mayor claridad posible. Debido a esto realizaron los diagramas correspondientes, en el software Enterprise Architect que se muestra a continuación en la imagen. 
+### Clase Arrendador convertido en diagrama de secuencias.
+
+![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/dia1.PNG)
+
+Fig. Diagrama de secuencias de la clase Arrendador.
+### Clase Arrendatario o inquilino convertido en diagrama de secuencias.
+
+![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/dia2.PNG)
+
+Fig. Diagrama de secuencia de la clase Arrendatario.
+### El siguiente enlace contiene el [Archivo Final](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/Diagramas/DIAGRAMAS%20DE%20CLASE.eap) que fue realizado en el software Enterprise Architect. 

@@ -14,4 +14,4 @@ Fig. Diagrama de secuencias de la clase Arrendador.
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/dia2.PNG)
 
 Fig. Diagrama de secuencia de la clase Arrendatario.
-### El siguiente enlace contiene el [Archivo Final](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/Diagramas/DIAGRAMAS%20DE%20CLASE.eap) que fue realizado en el software Enterprise Architect. 
+### El siguiente enlace contiene el [Archivo Final](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/Diagramas/DIAGRAMAS%20DE%20CLASE.eap) que fue realizado en el software Enterprise Architect. Dicho archivo contiene tanto los requisitos del funcionales, no funcionales y requisitos de información, así como los casos de uso, Diagramas de Clases y Diagramas de Secuencias que fueron elaborados en el transcurso del semestre.

@@ -6,3 +6,10 @@
 
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/Modelo%20de%20negocios.png)
 Fig. Modelo de negocio Canvas
+
+***
+## Bibliografía
+
+Sitio web official de Huawei: https://www.huawei.com/en/facts
+Sitio web :http://www.sycod.com/procesos_de_negocio_y_tecnologia.html
+Sitio web: https://www.bbvaopenmind.com/articulos/

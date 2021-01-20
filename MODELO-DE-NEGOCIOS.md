@@ -2,6 +2,6 @@
 ***
 # MODELO CANVAS DEL MODELO DE NEGOCIO
 ***
-### Para identificar y especificar con claridad que valor agrega nuestra aplicación a nuestros clientes, realizamos el modelo Canvas de la aplicación Tlax-Room, como se observa en la siguiente imagen del paso siguiente.
+### Para identificar y especificar con claridad que valor agrega nuestra aplicación a nuestros clientes, realizamos el modelo Canvas de la aplicación Tlax-Room, como se observa en la siguiente imagen, basado en la notación BPMN.
 
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/Modelo%20de%20negocios.png)

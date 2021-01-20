@@ -7,4 +7,4 @@
 ### A continuación se presenta el proceso de negocio de la aplicación TLAX-ROOM, que se realizó en el software Bizagi Modeler.
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/proceso%20de%20negocio..PNG)
 
-Fig. Modelo de negocios basado en BPMN _Tlax-Room
+Fig. Proceso de negocios basado en BPMN _Tlax-Room

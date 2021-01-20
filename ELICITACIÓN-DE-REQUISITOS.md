@@ -5,6 +5,8 @@
 ### A continuación se presentan los Objetivo del sistema, con base a nuestro modelo de negocios y a la información recabada.
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/Objetivos%20del%20sistema.PNG)
 
+Fig. Objetivos del sistema
+
 ***
 # REQUISITOS DEL SISTEMA
 ***
@@ -39,14 +41,21 @@
 La siguiente imagen proporciona un ejemplo de un requisito de información ya licitado en la platilla.
 
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/Requisitos%20del%20Sistema..PNG)
+
+Fig. Ejemplo Requisito de Información.
+
 ## 2.2. Requisitos Funcionales
 La siguiente imagen proporciona un ejemplo de un requisito funcional ya licitado en la platilla.
 
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/RFuncionales-architect.PNG)
+
+Fig. Ejemplo Requisito Funcional
 ## 2.3. Requisitos No Funcionales
 La siguiente imagen proporciona un ejemplo de un requisito no funcional ya licitado en la platilla.
 
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/RNF-architect.PNG)
+
+Fig. Ejemplo Requisito No Funcional
 
 ## 2.4. Registro en Architect
 ### En la siguiente imagen se observan tanto los requisitos de información, los requisitos funcionales y no funcionales registrados en el software Enterprise Architect.
@@ -62,18 +71,18 @@ La siguiente imagen corresponde al Diagrama de casos de uso del subsistema [Gest
 
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/Gestion%20de%20clientes%20o%20usuarios.PNG)
 
-Diagrama de casos de uso del subsistema Gestión de clientes.
+Fig. Diagrama de casos de uso del subsistema Gestión de clientes.
 
 La siguiente imagen corresponde al Diagrama de casos de uso del subsistema [Gestión de cuartos o departamentos](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/Diagramas/tlax_Roon2.EAP).
 
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/Gestion%20de%20clientes%20o%20departamentos..PNG)
 
-Diagrama de casos de uso del subsistema Gestión de cuartos o departamentos.
+Fig. Diagrama de casos de uso del subsistema Gestión de cuartos o departamentos.
 
 La siguiente imagen corresponde al Diagrama de casos de uso del subsistema [Gestión de búsquedas.](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/Diagramas/TlaxRoon3.EAP)
 
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/Gestion%20de%20busquedas.PNG)
 
-Diagrama de casos de uso del subsistema Gestión de búsquedas.
+Fig. Diagrama de casos de uso del subsistema Gestión de búsquedas.
 
 

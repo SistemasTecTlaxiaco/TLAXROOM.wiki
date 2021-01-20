@@ -17,3 +17,9 @@ Fig. Diagramas de clases de sistema a desarrollar.
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/diagramas_aRCHITEC.PNG)
 
 Fig. [Diagrama de clases o modelo de dominio del sistema.](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/Diagramas/DIAGRAMAS%20DE%20CLASE.eap)
+
+***
+## Bibliografía
+
+Sitio web: https://www.uv.mx/personal/fcastaneda/files/2015/08/G_Capitulo_6_Ingenieria_de_Requerimientos.pdf
+Sitio web: http://www.pmoinformatica.com/2017/02/requerimientos-funcionales-ejemplos.html

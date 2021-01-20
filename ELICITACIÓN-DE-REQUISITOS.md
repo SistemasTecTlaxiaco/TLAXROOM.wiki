@@ -47,8 +47,26 @@ La siguiente imagen proporciona un ejemplo de un requisito funcional ya licitado
 La siguiente imagen proporciona un ejemplo de un requisito no funcional ya licitado en la platilla.
 
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/RNF-architect.PNG)
-**### Registro en Architect**
-En la siguiente imagen se observan tanto los requisitos de información, los requisitos funcionales y no funcionales registrados en el software Enterprise Architect.
+
+## 2.4. Registro en Architect
+### En la siguiente imagen se observan tanto los requisitos de información, los requisitos funcionales y no funcionales registrados en el software Enterprise Architect.
 
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/requisitos_architect.PNG)
+
+***
+# CASOS DE USO
+***
+### Un caso de uso es la descripción de una acción o actividad. Un diagrama de caso de uso es una descripción de las actividades que deberá realizar alguien o algo para llevar a cabo algún proceso. Los personajes o entidades que participarán en un diagrama de caso de uso se denominan actores. 
+
+La siguiente imagen corresponde al Diagrama de casos de uso del subsistema Gestión de clientes.
+
+![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/Gestion%20de%20clientes%20o%20usuarios.PNG)
+
+La siguiente imagen corresponde al Diagrama de casos de uso del subsistema Gestión de clientes o departamentos.
+
+![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/Gestion%20de%20clientes%20o%20departamentos..PNG)
+
+La siguiente imagen corresponde al Diagrama de casos de uso del subsistema Gestión de búsquedas.
+
+![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/Gestion%20de%20busquedas.PNG)
 ### En el siguiente enlace se encuentra el documentos

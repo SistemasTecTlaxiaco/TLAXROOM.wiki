@@ -47,7 +47,8 @@ La siguiente imagen proporciona un ejemplo de un requisito funcional ya licitado
 La siguiente imagen proporciona un ejemplo de un requisito no funcional ya licitado en la platilla.
 
 ![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/RNF-architect.PNG)
-Así mismo en la siguiente imagen se observan dichos requisitos en el software Enterprise Architect.
+**### Registro en Architect**
+En la siguiente imagen se observan tanto los requisitos de información, los requisitos funcionales y no funcionales registrados en el software Enterprise Architect.
 
-
+![](https://github.com/EDITH-R/Fundamentos-de-Ingenieria-de-Software/blob/main/IMAGENES/requisitos_architect.PNG)
 ### En el siguiente enlace se encuentra el documentos

@@ -20,7 +20,7 @@ indice
 
 ***
 
-# ** Participantes del proyecto**
+# **Participantes del proyecto**
 ***
 
 # **Objetivos del Sistema**

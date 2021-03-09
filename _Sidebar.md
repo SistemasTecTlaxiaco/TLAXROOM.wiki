@@ -19,6 +19,7 @@ indice
 # **Introducción**
 
 ***
+
 # ** Participantes del proyecto**
 ***
 

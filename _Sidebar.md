@@ -1,6 +1,6 @@
 indice
 
 ***
-Bienvenida
+[Bienvenida](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki)
 
 ***

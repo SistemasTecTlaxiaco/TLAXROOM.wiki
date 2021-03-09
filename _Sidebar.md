@@ -4,10 +4,10 @@ indice
 # [**Bienvenida**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki)
 
 ***
-# [**Portada**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/a)-Portada)
+# [Portada](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/a)-Portada)
 
 ***
-# [**Índice**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/b)-%C3%8DNDICE)
+# [Índice](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/b)-%C3%8DNDICE)
 ***
 # [**Lista de Figuras**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/LISTA-DE-FIGURAS)
 

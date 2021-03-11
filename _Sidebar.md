@@ -22,26 +22,27 @@
 
 # [**Objetivos del Sistema**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/7.-_-OBJETIVOS-DEL-SISTEMA)
 
-# **Requisitos de información**
+# [Requisitos de información](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/REQUISITOS-DE-INFORMACI%C3%93N)
 
 
-# **Requisitos Funcionales**
+# **[Requisitos Funcionales](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/REQUISITOS-FUNCIONALES)**
 
 
 
-# **Definición de Actores**
+# **[Definición de Actores](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DEFINICION-DE-ACTORES)**
 
 
-# **Casos de Uso**
+# **[Casos de Uso](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/CASOS-DE-USO)**
 
 
-# **Requisitos Funcionales**
+# **[Requisitos no Funcionales](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/REQUISITOS-NO-FUNCIONALES)**
 
 
-# **Diagrama de Clases**
+# **[Diagrama de Clases](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DIAGRAMA-DE-CLASES)**
 
 
-# **Diagrama de Secuencia**
+# **[Diagrama de Secuencia](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DIAGRAMAS-DE-SECUENCIA)**
 
+# **[Matriz de Rastreabilidad](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Matriz-de-Trazabilidad)**
 
 # **Proyecto en Architec**

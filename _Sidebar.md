@@ -44,5 +44,7 @@
 # **[Diagrama de Secuencia](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DIAGRAMAS-DE-SECUENCIA)**
 
 # **[Matriz de Rastreabilidad](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Matriz-de-Trazabilidad)**
+# **[DRA](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DRA)**
+
 
 # **Proyecto en Architec**

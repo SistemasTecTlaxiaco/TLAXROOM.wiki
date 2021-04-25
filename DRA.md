@@ -1,7 +1,20 @@
 ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/PORTADA1.jpg)
 
 
-
+# Contenido
+## Lista de figuras	2
+## Introducción	3
+## Participantes en el proyecto	3
+## Alcance De La Arquitectura	3
+## Objetivos De La Arquitectura	4
+## Interfaz Gráfica (Mokups)	4
+## Diagrama De Clases	11
+## Diagrama De Secuencia	12
+## Vista de Datos (Diagrama Relacional)	13
+## Modelo Vista Controlador	15
+## Resultado	17
+## Conclusión	18
+## Bibliografía	18
 
 
 
@@ -34,3 +47,18 @@
 
 # Índice de tablas
 ### Tabla 1------------ integrantes de equipo	3
+
+
+Introducción 
+
+En este trabajo se presentará la documentación detallada de la arquitectura, en la cual se pondrán todos los factores importantes para nosotros en el desarrollo de proyecto basándonos en los requisitos y la validación por parte del cliente y líder del proyecto, para que así nuestro proyecto tenga una funcionalidad, eficacia y diseño adecuado de acuerdo a la necesidad que se tiene.
+
+Participantes en el proyecto
+
+	
+ 
+Tabla 1 integrantes de equipo
+Alcance De La Arquitectura
+El sistema será inicialmente implementado en la web para así posteriormente se pueda generar una aplicación móvil multiplataforma (iOS Android), en esto cabe recalcar para poder usar la plataforma debe haber un registro para almacenarla en la base de datos. La arquitectura se empleará en un ambiente cliente/servidor, en un modelo de aplicación distribuida, en la cual consiste en que las tareas fijadas anteriormente se reparten entre los arrendadores, servidores que demandan el sistema.
+
+

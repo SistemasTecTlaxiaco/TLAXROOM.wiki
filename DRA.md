@@ -147,7 +147,107 @@ Aquí se puede acceder el administrador para previas modificaciones del cuarto l
 
 
 Aquí se puede acceder el administrador para previas modificaciones del cuarto los inquilinos y usuarios arrendadores que se tienes quejas costos y las utilidades del propietario
+
 ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/mocs13.jpg)
+
+Ilustración 12 detalles de administración
+
+
+## Diagrama De Clases
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/Diagrma%20de%20clase.jpg)
+
+ Ilustración 13Diagrama de clases o modelo de dominio del sistema.
+
+
+## Diagrama De Secuencia
+
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/Diagrama%20sec.jpg)
+
+Ilustración 14Diagrama de secuencias de la clase Arrendador.
+
+  ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/Diagrama%20sec2.jpg)
+
+Ilustración 15Diagrama de secuencia de la clase Arrendatario.
+
+## Vista de Datos (Diagrama Relacional)
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/Diagrama-relac.jpg) 
+
+Ilustración 16Diagrama Relacional
+
+## Diagrama De Componentes
+  ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/diagCompo.jpg) 
+
+Ilustración 17Diagrama de componentes
+
+
+
+
+## Diagrama De Estados
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/diagramEst.jpg)
+
+Ilustración 18Diagram de casos Usuario-Arrendador -uso
+
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/diagrm-est2.jpg)
+
+Ilustración 19Diagrama de estados de Administrador
+
+
+
+## Diagrama De Despliegue
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/Diaggram-desp.jpg)
+
+Ilustración 20Diagrama de despliegue
+
+## Modelo Vista Controlador
+
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/modelo-Vista.jpg)
+
+Ilustración 21modelo vista
+
+
+
+Se trata de un modelo muy maduro y que ha demostrado su validez a lo largo de los años en todo tipo de aplicaciones, y sobre multitud de lenguajes y plataformas de desarrollo.
+
+El Modelo que contiene una representación de los datos que maneja el sistema, su lógica de negocio, y sus mecanismos de persistencia.
+La Vista, o interfaz de usuario, que compone la información que se envía al cliente y los mecanismos interacción con éste.
+El Controlador, que actúa como intermediario entre el Modelo y la Vista, gestionando el flujo de información entre ellos y las transformaciones para adaptar los datos a las necesidades de cada uno.
+En TroopSF queremos crear procesos que aseguren calidad en los programas que realizamos y esa calidad atiende a diversos parámetros que son deseables para todo desarrollo, como la estructuración de los programas o reutilización del código, lo que debe influir positivamente en la facilidad de desarrollo y el mantenimiento.
+El modelo, que se encarga de los datos de la app, consulta la base de datos y digamos, obtiene todos los vídeos del curso de AngularJS, la información del curso y el título, el modelo responde al controlador con los datos que pidió (nota como en la imagen las flechas van en ambos sentidos, porque el controlador pide datos, y el modelo responde con los datos solicitados).
+
+Una vez el controlador tiene los datos del curso de AngularJS, se los manda a la vista, la vista aplica los estilos, organiza la información y construye la página que vez en el navegador.
+1.	El usuario interactúa con la interfaz de usuario de alguna forma (por ejemplo, el usuario pulsa un botón, enlace, etc.)
+2.	El controlador recibe (por parte de los objetos de la interfaz-vista) la notificación de la acción solicitada por el usuario. El controlador gestiona el evento que llega, frecuentemente a través de un gestor de eventos (handler) o callback.
+3.	El controlador accede al modelo, actualizándolo, posiblemente modificándolo de forma adecuada a la acción solicitada por el usuario (por ejemplo, el controlador actualiza el carro de la compra del usuario). Los controladores complejos están a menudo estructurados usando un patrón de comando que encapsula las acciones y simplifica su extensión.
+4.	El controlador delega a los objetos de la vista la tarea de desplegar la interfaz de usuario. La vista obtiene sus datos del modelo para generar la interfaz apropiada para el usuario donde se refleja los cambios en el modelo (por ejemplo, produce un listado del contenido del carro de la compra). El modelo no debe tener conocimiento directo sobre la vista. Sin embargo, se podría utilizar el patrón Observador para proveer cierta indirección entre el modelo y la vista, permitiendo al modelo notificar a los interesados de cualquier cambio. Un objeto vista puede registrarse con el modelo y esperar a los cambios, pero aun así el modelo en sí mismo sigue sin saber nada de la vista. El controlador no pasa objetos de dominio (el modelo) a la vista aunque puede dar la orden a la vista para que se actualice. Nota: En algunas implementaciones la vista no tiene acceso directo al modelo, dejando que el controlador envíe los datos del modelo a la vista.
+
+
+5.La interfaz de usuario espera nuevas interacciones del usuario, comenzando el ciclo nuevamente.
+Resultado
+
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/mocsFinal.jpg)
+
+Ilustración 22 Resultado
+
+
+Al final de aplicar los elementos necesarios que se necesita para una buena interfaz, los botones, barras de desplazamiento, imágenes, paleta de colores, un estilo de letra para toda la interfaz. 
+
+
+
+
+
+### Conclusión
+
+Una vez de haber desarrollado la documentación de la arquitectura de software, podemos concluir con una buena interfaz, con la definición y el alcance que tendrá, además se presentan los componentes necesarios para tener una buena interfaz con funcionalidad de sus botones como búsqueda por filtros,  los cuartos, roomie favoritos y la cuenta del usuario  también se relacionado un gestor de base de datos, con sus componentes, las vista de casos de uso generados en Enterprise Architec, en el cual se trabajaron el registro del usuario, el perfil del mismo, diagramas de clases.
+
+En este trabajo cabe mencionar la eficiencia de ambiente clientes, arrendador y clientes servidor que en el momento solo es una aplicación en internet y posteriormente será multiplataforma en la cual se hizo una combinación de colores, barras, secciones. Junto con ellos ira conectada una base de datos en MySQL y el lenguaje de PHP que sería un modelo de vista en conjunto de un estilo en CSS.
+
+
+### Bibliografía
+
+Modelo vista controlador (MVC). (2021). Obtenido de https://www.troopsf.com/mvc/
+
+Universidad de Alicante. (2020). Obtenido de https://si.ua.es/es/documentacion/asp-net-mvc-3/1-dia/modelo-vista-controlador-mvc.html
+
 
 
 

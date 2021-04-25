@@ -75,6 +75,79 @@ La página principal donde muestra las opciones en este caso buscar o publicar u
 
 
 Para poder arrendar o renta un cuarto se necesita crear una cuenta puede vincularse a la de Facebook o la de Google 
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/Mocs2.jpg)
+
+
+Posteriormente se procede a llenar el formulario para poder registrarse en el sistema entre ellos el nombre apellidos edad sexo correo contraseñas.
+
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/Mocs3.jpg)
+
+Se presenta la tabla donde podemos visualizar los apartados de filtros cuartos roomies favoritos y el usuario con sus opciones
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/mocs4.jpg)
+
+
+
+Ilustración 4categoria de sistema
+
+Se muestra la busqueda por filtros uno de ellos que se busca cuarto y el presupuesto con el que se cuenta ademas de que tipo de cuartos se encuentran y si se aceotan mascotas
+
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/mocs5.jpg)
+
+Ilustración 5búsqueda por filtros
+
+
+
+Ahora se muestra el apartado de roomies donde se encuentra disponible el precio ubicación y junto con ello el costo
+
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/mocs6.jpg)
+
+Ilustración 6 apartado de rommies
+
+
+En el apartado de los cuartos se selecciona y se muestra la descripción del roomie lo servicios que tiene el cuarto su ubicación y la opción de llamar o mandar mensaje
+
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/mocs7.jpg)
+
+Ilustración 7 información de Roomie
+
+
+Se muestra la opción de favoritos estos van alojados en los mas vistos por el usuario o recomendaciones que se tiene por el publico
+
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/mocs8.jpg)
+
+Ilustración 8sección de favoritos
+
+
+Se muestra el apartado de buscar donde se selecciona la zona y el pago máximo por mes además de selección de que quiere que contenga la habitación normas entre otras cosas
+
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/mocs9.jpg)
+
+Ilustración 9 Sección de búsqueda de cuarto
+
+
+Se muestra la opción de publicar habitación donde y se registra la ubicación que características y normas tiene y alguna descripción extra
+
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/mocs10.jpg)
+
+Ilustración 10 publicación de habitación
+
+
+Se muestra las opciones de usuario que se tiene una de ella los mensajes publicaciones siguiendo ayuda y salir
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/mocs11.jpg)
+
+Ilustración 11 opción de usuario
+
+
+
+
+Aquí se puede acceder el administrador para previas modificaciones del cuarto los inquilinos y usuarios arrendadores que se tienes quejas costos y las utilidades del propietario
+
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/mocs12.jpg)
+
+
+
+Aquí se puede acceder el administrador para previas modificaciones del cuarto los inquilinos y usuarios arrendadores que se tienes quejas costos y las utilidades del propietario
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/mocs13.jpg)
 
 
 

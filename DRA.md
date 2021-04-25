@@ -49,16 +49,28 @@
 ### Tabla 1------------ integrantes de equipo	3
 
 
-Introducción 
+# Introducción 
 
 En este trabajo se presentará la documentación detallada de la arquitectura, en la cual se pondrán todos los factores importantes para nosotros en el desarrollo de proyecto basándonos en los requisitos y la validación por parte del cliente y líder del proyecto, para que así nuestro proyecto tenga una funcionalidad, eficacia y diseño adecuado de acuerdo a la necesidad que se tiene.
 
-Participantes en el proyecto
-
+## Participantes en el proyecto
+## Tabla 1 integrantes de equipo
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/Rol_page-0001.jpg)
 	
  
-Tabla 1 integrantes de equipo
-Alcance De La Arquitectura
+
+## Alcance De La Arquitectura
 El sistema será inicialmente implementado en la web para así posteriormente se pueda generar una aplicación móvil multiplataforma (iOS Android), en esto cabe recalcar para poder usar la plataforma debe haber un registro para almacenarla en la base de datos. La arquitectura se empleará en un ambiente cliente/servidor, en un modelo de aplicación distribuida, en la cual consiste en que las tareas fijadas anteriormente se reparten entre los arrendadores, servidores que demandan el sistema.
+
+
+## Objetivos De La Arquitectura
+-	Funcionalidad: Ha sido diseñado de que satisfagan las necesidades implícitas o explícitas de los usuarios, al ser utilizado bajo condiciones específicas
+-	Mantenible: Que cumpla con su función y permitir futuras mejoras.
+-	Confiablidad: No debe causar conflictos entre administrador arrendatario.
+-	Eficiencia: El sistema debe solo ocupar   recursos necesarios del sistema.
+-	Portabilidad: Por el diseño en MYSQL, PHP Y CSS, ocupa muy poco espacio en la memoria, lo cual es eficiente.
+### Interfaz Gráfica (Mokups)
+La página principal donde muestra las opciones en este caso buscar o publicar un cuarto el inicio de sesión y la región en la que nos ubicamos
+
 
 

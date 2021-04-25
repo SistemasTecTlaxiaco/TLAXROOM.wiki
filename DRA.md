@@ -90,6 +90,7 @@ _Ilustración 4 categoria de sistema_
 Se muestra la busqueda por filtros uno de ellos que se busca cuarto y el presupuesto con el que se cuenta ademas de que tipo de cuartos se encuentran y si se aceotan mascotas
 
  ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/mocs5.jpg)
+
 _Ilustración 5 búsqueda por filtros_
 
 

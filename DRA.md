@@ -71,6 +71,10 @@ El sistema será inicialmente implementado en la web para así posteriormente se
 -	Portabilidad: Por el diseño en MYSQL, PHP Y CSS, ocupa muy poco espacio en la memoria, lo cual es eficiente.
 ### Interfaz Gráfica (Mokups)
 La página principal donde muestra las opciones en este caso buscar o publicar un cuarto el inicio de sesión y la región en la que nos ubicamos
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/MOCS1.jpg)
+
+
+Para poder arrendar o renta un cuarto se necesita crear una cuenta puede vincularse a la de Facebook o la de Google 
 
 
 

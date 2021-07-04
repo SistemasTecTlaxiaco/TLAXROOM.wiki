@@ -88,6 +88,292 @@ Diseñar, codificar, validar el login de un sistema aplicando  el Modelo arquite
 
 # SPRINT 1: Diseño, codificación y validación del Login del Sistema.
 # Product Backlog
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/img1.png)
+
+
+
+# Sprint Plannig 
+Reunión de equipo de desarrollo
+Plataforma y fecha: Microsoft Teams, a 30 de Abril del 2021.
+Hora: 9:00-10:00 am.
+Tema: Asignación de actividades que se desarrollaran durante el sprint 1, así como la definición de la tecnología para el diseño del front end  y la duración para la entrega en tiempo y forma.
+Participantes
+ •	Juan Carlos Chávez Santiago
+ •	Reyes Barios Jaime
+ •	Edith Reyes Sánchez
+# Sprint Backlog
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/historia.png)
+
+_Historia de Usuario: Programación Front End._
+
+
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/historiaUs.png)
+
+_Ilustración 1: Historia de Usuario_
+***
+# Seguridad de App con sesiones en PHP y encriptación de datos.
+1-Se muestra el código de la seguridad y encriptación de la contraseña de los usuarios en una base de dato 
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/encriptacion.png)
+
+_Ilustración 2encriptación_
+
+1.1-Como resultado de la encriptación y seguridad de datos se muestra el ejemplo en la siguiente ilustración donde es encriptado las contraseñas en el base de datos
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/seguridad.png)
+ 
+Ilustración 3 seguridad de datos
+
+
+
+#  Diseño de login y bases de datos 
+
+2-Se diseña el login para la parte de inicio de sección de usuarios para arrendar cuartos 
+
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/login1.png)
+
+_Ilustración 4 inicio de sesión_
+
+2-.1e muestra la parte de registro del login para los usuarios almacenando los registros en la base de datos 
+ 
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/loginregis.png)
+
+_Ilustración 5 Registro Login_
+
+2.2 se hace la codificación del login la parte principal del contenido que se mostrara para el usuario para iniciar sesión 
+ 
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/codificacion.png)
+
+_Ilustración 6 codificacion login_
+
+
+2.3 Esta codificación es la validación de inicio de sesión de un usuario del login con la base de datos 
+ 
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/validacion.png)
+
+_Ilustración 7 Validacion de datos_
+
+
+2.4 La parte del registro de usuario codificado con un formulario para los datos a ingresar del usuario 
+
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/codificacionregis.png)
+
+_Ilustración 8 codificación de registro_
+
+
+2.5 En esta codificación se muestra la validación de los datos de registro del login con la verificación de la tabla en la base de datos para almacenar datos de los usuarios 
+
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/validacionregis.png)
+
+_Ilustración 9 Validacion de registro_
+
+
+2.6 Se realiza la conexión del login con la base de datos del proyecto para hacer funcional los registros de usuarios 
+ 
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/conexion.png)
+
+_Ilustración 10 conexión a base de datos_
+
+
+# Diseño de tablas con campos y atributos
+
+3 -La base de datos es diseñada haciendo uso de la entidad relación para la conexión de las tablas en la base de dato
+
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/disenob.png)
+
+_Ilustración 11 diseño de base de datos_
+
+3.1 Para la implementación de las tablas en base de datos se usa phpmyadmin xaamp para crear tablas que se utilizaran para realizar el proyecto. Para ello se crearon 9 tablas con sus correspondientes   columnas y atributos 
+ 
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/tabla.png)
+
+_Ilustración 12 Tablas de base de datos_
+
+
+3.2 Se crea la tabla con el nombre propietario que esa se utilizara para aquellos usuarios que ofrecen rentar cuartos o habitaciones incluyendo los siguientes registros 
+ 
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/tablapro.png)
+
+_Ilustración 13 tabla propietario_
+
+
+3.4 Se crea una tabla llamada inmuebles que contiene informaciones inmuebles que cuentan los cuartos o habitaciones con los siguientes registros de datos
+ 
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/tablainmu.png)
+
+_Ilustración 14 tablas inmuebles_
+
+3.5 La tabla de inquilinos es para almacenar datos de personas que buscan hacer y rentar un cuarto o habitación, así como los datos que se muestra en la ilustración 
+
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/tablainq.png)
+
+_Ilustración 15 tabla inquilinos_
+
+
+3.6 Tabla de contrato es donde se guardará la información de cada inquilino que desea rentar una habitación o cuarto
+ 
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/tablacontr.png)
+
+_Ilustración 16 tabla contrato_
+
+
+
+
+3.7 Registros de alquiler en esta tabla se inserta información del inquilino que rentaran  un cuarto
+ 
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/tablaalquiler.png)
+
+_Ilustración 17 tabla alquiler_
+
+
+3.8 Tabla de pagos se registran información de los pagos a realizar de la habitación 
+
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/tablapagos.png)
+
+_Ilustración 18 tabla pagos_
+
+
+3.9 Tabla de costos son donde se almacenarán los costos de dichas habitaciones a rentar 
+ 
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/tablacosto.png)
+
+_Ilustración 19 tabla costos_
+
+
+
+
+# Procedimientos y funciones.
+
+4.Se realiza la prueba de la conexión de la base de datos con el login realizado 
+Haciendo un registro con los siguientes datos 
+
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/loginregistro.png)
+
+_Ilustración 20 login registro_
+
+
+4.1 Se muestra una conexión exitosa de registro de datos 
+
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/loginconectado.png)
+
+_Ilustración 21 login conectado_
+
+4.2 Se muestra en la tabla de login los datos almacenados del registro de usuario 
+
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/tablalogin.png)
+
+_Ilustración 22 tabla login_
+
+4.3 Una vez registrado el usuario se inicia sesión para verificar la prueba de conexión
+ 
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/logininiciar.png)
+
+_Ilustración 23 login iniciar sesión_
+
+4.4 Nos muestra que se ha iniciado exitosamente la sesion del usuario 
+
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/loginAcceso.png)
+
+_Ilustración 24 acceso de usuario_
+
+
+
+
+# Creación del proyecto en visual Studio controlando las versiones con git 
+
+Para poder crear un nuevo proyecto debemos de tener en cuenta en donde lo queremos almacenar, para esto es muy importante movernos dentro de nuestra terminal Git Bash, una vez hayamos pensado en donde queremos almacenar nuestro proyecto, debemos de saber dónde nos encontramos dentro de nuestra terminal, regularmente siempre nos ubica en nuestro escritorio.
+
+  ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/ubicargit.png)
+
+_Ilustración 25: Ubicar la direccion del proyecto._
+
+
+1.	Conectando Git Local con GitHub 
+Como ya tenemos un repositorio creado llamado TlaxRoom ingresamos a GitHub nos posicionamos en la pestaña code, damos clic en el botón code para obtener la ruta y trabajar remotamente.
+ 
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/obtener.png)
+
+_Ilustración 26: Obteniendo ruta del repositorio TLAXROOM._
+
+
+1.1.	Posteriormente en el escritorio creamos una carpeta llamada Git y dentro de la carpeta abrimos la terminal de Git.
+ 
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/abriendoTer.png)
+
+_Ilustración 27: Abriendo terminal de Git en la carpeta Git._
+
+
+1.2.	En la terminal escribimos el comando git clone seguido de la dirección del repositorio para clonar dicho repositorio y poder trabajar remotamente en él.
+
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/clonandoRep.png)
+ 
+_Ilustración 28: Clonando el repositorio TLAXROOM._
+
+1.3.	Una vez clonado el repositorio se procede a crear los commits para guardar los cambios cada que se realice una modificación en nuestro código.
+
+  ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/comandogit.png)
+
+_Ilustración 29: Comando git commit._
+
+
+1.4.	Con el comando git config procedemos a configurar el usuario que realizara los cambios.
+ 
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/configurandoUs.png)
+
+_Ilustración 30: Configurando usuario._
+
+
+1.5.	Con el comando git Branch procedemos a crear las ramas Desarrollo y Pruebas puesto que ramas Master ya fue creada al crear el repositorio. 
+
+  ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/creandoRam.png)
+
+_Ilustración 31: Creando las ramas Desarrollo y Pruebas._
+
+
+1.6.	Posteriormente con el comando git status veremos el estado de la rama master, como observamos los archivos creados aún no se ha agregado al área de trabajo.
+ 
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/viendoEst.png)
+
+_Ilustración 32: Viendo el estado de la rama master._
+
+
+1.7.	Procedemos a agregar estos archivos a la rama Desarrollo, para eso salimos de la rama master y con el comando git checkout Desarrollo accedemos.
+ 
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/gitchek.png)
+
+_Ilustración 33: comando git checkout Desarrollo_
+
+
+1.8.	Con el comando git add . agregamos los archivos al área de trabajo de la rama Desarrollo.
+ 
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/gitadd.png)
+
+_Ilustración 34: Comando git add._
+
+
+1.9.	Posteriormente con el comando git commit guardamos los cambios de los archivos creados y también los cambios posteriores.
+
+  ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/guardandocambio.png)
+
+_Ilustración 35: guardando cambios con git commit._
+
+
+1.10.	Posteriormente procedemos subir los archivos a la rama desarrollo en el servidor remoto.
+ 
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/subiendoarch.png)
+
+_Ilustración 36: Subiendo los archivos al repositorio remoto con git push._
+
+
+
+2.	Creación de la estructura con metodología MVC
+
+
+  ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/mvc.png)
+
+_Ilustración 37: Creando estructura MVC._
+
+
+
+
 
 
 

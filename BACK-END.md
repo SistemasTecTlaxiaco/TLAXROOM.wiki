@@ -374,6 +374,132 @@ _Ilustración 37: Creando estructura MVC._
 
 
 
+# SPRINT 2: Configuración de ambiente remoto Github y Heroku
+### Product Backlog
+
+  ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/productblak.png)
+
+### Sprint Plannig 
+Reunión de equipo de desarrollo
+Plataforma y fecha: Microsoft Teams, a 15 de Mayo del 2021.
+Hora: 9:00-10:00 am.
+Tema: Asignación de actividades que se desarrollaran durante el sprint 2, así como la definición de la tecnología para el diseño del front end y la duración para la entrega en tiempo y forma.
+Participantes
+
+* •	Juan Carlos Chávez Santiago
+* •	Reyes Barios Jaime
+* •	Edith Reyes Sánchez
+
+### Sprint Backlog
+
+  ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/segundosprint.png)
+	
+ Historia de Usuario: Programación Front End.
+
+   ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/fronend.png)
+
+_Ilustración 38:Historia de Usuario._
+
+
+## Creación del entorno remoto
+
+1.	Creación de cuenta nueva app en Heroku.
+Comenzamos ingresando con usuario y contraseña en Heroku, para posteriormente crear una nueva aplicación. Para ello damos clic en el botón créate new app.
+ 
+  ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/creandoHeruk.png)
+
+_Ilustración 39: Creando cuenta en heroku._
+1.2.	Ingresar el nombre de la aplicación, la región y dar clic en el botón Create app.
+ 
+  ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/nuevaapp.png)
+
+_Ilustración 40: Creando nueva Aplicación._
+
+
+2.	Creación de un nuevo repositorio nombrado como logintlaxroom el cual se vinculará con Heroku.
+ 
+  ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/creacionRepo.png)
+
+_Ilustración 41: Creación del repositorio logintlaxroom._
+
+2.1.	Subiendo archivos al repositorio logintlaxroom.
+Para ello clonamos nuestro repositorio que se encuentra en la organización SistemaTecTlaxiaco. Y posteriormente realizamos los commits en el nuevo repositorio.
+ 
+  ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/archivosSubid.png)
+
+_Ilustración 42: archivos subidos al repositorio._
+
+
+3.	Vinculación de Git Hub con Heroku para desplegar el dominio del sistema a desarrollar.
+Para ello dar clic en la sección de GitHub, para poder vincular a nuestro repositorio.
+
+  ![]( https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/applicacionlogin.png)
+
+_Ilustración 43: Aplicación login-tlaxroom creada._
+
+
+2.2.	Damos clic en el botón Connect to GitHub.
+ 
+  ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/conectandoGithub.png)
+
+_Ilustración 44: Conectando GitHub con Heroku._
+
+2.3.	Se procede a buscar el repositorio para vincularlo a la aplicación creada, encontrado el repositorio dar clic en el botón Connet.
+ 
+  ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/conectandoapp.png)
+
+_Ilustración 45: Conectando la aplicación al repositorio logintlaxroom._
+
+
+2.4.	En la siguiente imagen observamos que la vinculación se realizó con éxito.
+ 
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/vinculacionexit.png)
+
+_Ilustración 46: Vinculacion con exito._
+
+2.5.	Posteriormente procedemos a habilitar implementaciones automáticas desde la rama principal o main.
+ 
+  ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/desplegandoapp.png)
+
+_Ilustración 47: Desplegando la aplicación con la rama main._
+
+
+2.6.	La imagen siguiente muestra que las implementaciones se realizaron correctamente.
+ 
+  ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/desplenadoAPPP.png)
+
+_Ilustración 48: Desplegando aplicación._
+
+2.7.	Desplegamos la aplicación para observar si se implementó con éxito.
+
+   ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/vistadesplegada.png)
+
+_Ilustración 49: vista desplegada  de la aplicación login-tlaxroom._
+
+
+
+2.8.	Procedemos a agregar el complemento jawsDB Maria para conectar a la base de datos remotamente.
+
+   ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/agregandoCompl.png)
+
+_Ilustración 50: Agregando complementos._
+2.9.	Nos dirigimos a la pestaña resources y observamos que ya se agrego el complemento para conectar a base de datos.
+
+  ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/Desarrollo/IMAGENES/complementoagregado.png)
+  
+# Conclusión 
+
+Una vez de haber desarrollado la documentación de  Login para Back-end,, podemos concluir con una buen desarrollo y codificación del login ,con el alcance que tendrá, además se presentan los componentes necesarios para tener una buena conexión con la base de datos para que sea funcional e interactivo con el cliente al igual que sea fácil de interactuar  con funcionalidad de sus botones como el registro y el acceso del usuario ,el registro del usuario es relacionado un gestor de base de datos, con sus componentes necesario para la captura y almacenamiento de datos del usuario teniendo en cuenta la seguridad y encriptación de datos  
+La encriptación es el proceso de ofuscar datos mediante el uso de una clave o contraseña que consigue quienes accedan a ellos sin la password adecuada, no puedan encontrar ninguna utilidad en los mismos, puesto que resulta imposible descifrar su contenido. en el caso de que el ordenador host de la base de datos estuviese mal configurado y un hacker llegase a obtener datos confidenciales, Al plantearse la encriptación de datos hay que tener en cuenta que:
+
+
+* El cifrado no resuelve los problemas de control de acceso.
+* Esta opción sí que mejora la seguridad, al limitar la pérdida de datos incluso si se omitieran esos controles.
+* Se tomo en cuenta todo para el desarrollo del login.
+
+
+
+
 
 
 

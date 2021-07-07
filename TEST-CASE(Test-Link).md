@@ -104,7 +104,7 @@ Teniendo organizado cada caso de prueba procedemos a añadir los resultados de c
 ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/resultados.png)
 Ilustración 12: Agregando resultados.
 
-# RESULTDOS
+# RESULTADOS
 
 En la siguiente imagen se observa el resultado de la sección de Login como vemos fue aprobada, pues su ejecución fue exitosa.
 ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/resultlogin.png)

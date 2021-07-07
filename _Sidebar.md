@@ -46,5 +46,5 @@
 # **[Matriz de Rastreabilidad](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Matriz-de-Trazabilidad)**
 # **[DRA](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DRA)**
 
-
+# **[TestRail(Test Link)](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/TEST-CASE(Test-Link))**
 # **Proyecto en Architec**

@@ -47,4 +47,6 @@
 # **[DRA](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DRA)**
 
 # **[TEST CASE(Test Link)](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/TEST-CASE(Test-Link))**
+# **[Sprint 1](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/FRONT-END#sprint-1-dise%C3%B1o-codificaci%C3%B3n-y-validaci%C3%B3n-del-login-del-sistema)**
+# **[Sprint 2](SPRINT 2: Configuración de ambiente remoto Github y Heroku)**
 # **Proyecto en Architec**

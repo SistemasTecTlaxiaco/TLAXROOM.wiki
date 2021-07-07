@@ -27,5 +27,15 @@ Ilustración 3: Historia de Usuario
 # Codificación
 ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/sprint%205/controlador%20admin..png)
 Ilustración 5: Controlador del admin.
-
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/sprint%205/modulo.png)
 Ilustración 6: Modelo del admin.
+
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/sprint%205/vista%20del%20admin..png)
+Ilustración 7: Vista del admin.
+
+***
+# Pruebas 
+
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/sprint%205/prueba%20admin..PNG)
+Ilustración 8: Prueba en TestRail
+

@@ -1,7 +1,7 @@
 ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/PORTADA1.jpg)
 
 
-# Contenido
+# índice
 ## Lista de figuras	2
 ## Introducción	3
 ## Participantes en el proyecto	3

@@ -59,8 +59,58 @@ Ilustración 4: Creando cuenta en TestRail.
 
 Una vez confirmada nuestra cuenta procedemos a crear un nuevo proyecto, para ello damos clic en el botón Agregar Proyecto.
 ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/nuevo.png)
+Ilustración 5: Agregando nuevo proyecto.
 
+Agregamos el Nombre del Proyecto, agregamos una descripción, seleccionamos la opción utilizar un repositorio para todos los casos y damos clic en Crear Proyecto.
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/datosproyectos.png)
+Ilustración 6: Datos del proyecto.
 
+Lo que prosigue es redactar cada uno de los casos de prueba en TestRail considerando los requisitos funcionales RF-01 y RF-08. 
+### Caso de prueba registro del usuario:
+Para registrar el caso de prueba del registro del usuario rellenamos los campos correspondientes como se muestra en la siguiente imagen, agregamos precondiciones, pasos y postcondiciones.
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/casoregusuario.png)
+Ilustración 7: Caso de prueba registro del usuario.
+
+Después de agregar cada uno de los pasos del sistema se procede a guardar y el resultado se muestra en la siguiente imagen.
+
+Para registrar el caso de prueba del acceso o login del sistema rellenamos los campos correspondientes como se muestra en la siguiente imagen, agregamos precondiciones, pasos y postcondiciones.
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/Caso%20de%20prueba%20Login%20del%20sistema.png)
+Ilustración 8: Caso de prueba Login del sistema.
+
+Después de agregar cada uno de los pasos del sistema se procede a guardar y el resultado se muestra en la siguiente imagen.
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/caso%20de%20prueba%20acceso%20al%20sistema%20con%20su%20secuencia%20de%20pasos.png)
+Ilustración 9: caso de prueba acceso al sistema con su secuencia de pasos.
+
+Repetir el proceso para cada uno de los casos de prueba, el resultado se muestra en la siguiente imagen. 
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/Total%20de%20casos%20de%20prueba.png)
+Ilustración 10: Total de casos de prueba.
+
+Después de agregar todos los casos de prueba organizamos por secciones, como se muestra en la imagen.
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/secciones.png)
+Ilustración 11: organizando por secciones.
+
+Teniendo organizado cada caso de prueba procedemos a añadir los resultados de cada uno de los casos, como se muestra a continuación, describiendo explícitamente los resultados observados durante el desarrollo de la prueba.
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/resultados.png)
+Ilustración 12: Agregando resultados.
+
+# RESULTDOS
+
+En la siguiente imagen se observa el resultado de la sección de Login como vemos fue aprobada, pues su ejecución fue exitosa.
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/resultlogin.png)
+Ilustración 13: Resultado de la sección del Login.
+
+Resultado del caso de prueba de la sección USUARIO como se observa en la imagen el caso de prueba para eliminar un usuario necesita pruebas adicionales para determinar su estado si es fallido o es aprobado. 
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/seccionusuario.png)
+Ilustración 14: Resultado de la prueba de la sección USUARIO.
+
+Resultado del caso de prueba de la sección INQUILINOS como se observa en la imagen el caso de prueba para eliminar un inquilino al igual que la sección anterior necesita pruebas adicionales para determinar su estado si es fallido o es aprobado. 
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/seccionesinquilinos.png)
+Ilustración 15: Resultado de la prueba de la sección INQUILINO.
+
+Al finalizar cada caso de prueba el software TestRail mostrara una gráfica con los resultados y porcentajes de cada estado que se ha obtenido durante las pruebas. 
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/resultadosfinal.png)
+Ilustración 16: Resultado Final.
+# CONCLUSION
 
 
 

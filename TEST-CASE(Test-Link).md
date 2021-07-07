@@ -26,12 +26,16 @@ La calidad de software empieza en el código, por eso el código debe ser lo má
 Una vez calculada, el resultado nos muestra los distintos caminos que puede seguir una aplicación, desde su entrada hasta su salida, según los bucles y condiciones que contenga.
 Para calcular la complejidad ciclomática se procede a realizar el grafo del Login considerando el siguiente requisito funcional.
 ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/RF-01%20REGISTRO.PNG)
+
 Ilustración 1: RF-01 Registro del usuario.	
 
 ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/RF-08%20LOGIN.PNG)
+
 Ilustración 2: RF-08	Ingreso a la cuenta o inicio de sesión.	
 ## Grafo del Login para calcular la complejidad por medio de la técnica de las regiones y determinar el número de caminos que ejecuta el Login.
 ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/grafo.png)
+
+
 Ilustración 3: Grafo del login.
 
 ## Utilizar las fórmulas matemáticas para determinar la complejidad y poder determinar cuántos casos de prueba se debe hacer al login.
@@ -55,26 +59,33 @@ El resultado nos indica que para poder acceder al sistema existen 3 caminos y al
 El primer paso es Crear o dar de alta una cuenta en TestRail como se describe a continuación. 
 Rellenamos cada uno de los campos y damos clic en el botón crear.
 ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/cuenta.png)
+
 Ilustración 4: Creando cuenta en TestRail.
 
 Una vez confirmada nuestra cuenta procedemos a crear un nuevo proyecto, para ello damos clic en el botón Agregar Proyecto.
 ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/nuevo.png)
+
 Ilustración 5: Agregando nuevo proyecto.
 
 Agregamos el Nombre del Proyecto, agregamos una descripción, seleccionamos la opción utilizar un repositorio para todos los casos y damos clic en Crear Proyecto.
 ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/datosproyectos.png)
+
 Ilustración 6: Datos del proyecto.
 
 Lo que prosigue es redactar cada uno de los casos de prueba en TestRail considerando los requisitos funcionales RF-01 y RF-08. 
 ### Caso de prueba registro del usuario:
 Para registrar el caso de prueba del registro del usuario rellenamos los campos correspondientes como se muestra en la siguiente imagen, agregamos precondiciones, pasos y postcondiciones.
+
 ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/casoregusuario.png)
+
 Ilustración 7: Caso de prueba registro del usuario.
 
 Después de agregar cada uno de los pasos del sistema se procede a guardar y el resultado se muestra en la siguiente imagen.
 
 Para registrar el caso de prueba del acceso o login del sistema rellenamos los campos correspondientes como se muestra en la siguiente imagen, agregamos precondiciones, pasos y postcondiciones.
+
 ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/Caso%20de%20prueba%20Login%20del%20sistema.png)
+
 Ilustración 8: Caso de prueba Login del sistema.
 
 Después de agregar cada uno de los pasos del sistema se procede a guardar y el resultado se muestra en la siguiente imagen.
@@ -111,6 +122,7 @@ Al finalizar cada caso de prueba el software TestRail mostrara una gráfica con 
 ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/test%20case/resultadosfinal.png)
 Ilustración 16: Resultado Final.
 # CONCLUSION
-
-
+En esta práctica se realizo el grafo del Login para realizar el cálculo de la complejidad ciclomática, que nos permitió conocer las rutas o caminos que existen para acceder a nuestro Login tomando en consideración los requisitos del sistema.
+Después de realizar esta practica se comprendió como aprovechar el software TestRail que es una solución de gestión de casos de prueba para aseguramiento de la calidad (QA) y equipos de desarrollo, que está diseñada para ayudar a los usuarios a organizar, gestionar y rastrear el proceso de prueba del software de la empresa.
+Además ayudo a encontrar los errores para garantizar que el sistema funcione correctamente, siga la secuencia correcta de los pasos definidos en los requisitos funcionales.
 

@@ -22,6 +22,8 @@
 
 # [**Objetivos del Sistema**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/7.-_-OBJETIVOS-DEL-SISTEMA)
 
+# [Contrato marco de desarrollo de software](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Contrato-de-lanzamiento-del-equipo-de-desarrollo)
+
 # [Requisitos de información](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/REQUISITOS-DE-INFORMACI%C3%93N)
 
 

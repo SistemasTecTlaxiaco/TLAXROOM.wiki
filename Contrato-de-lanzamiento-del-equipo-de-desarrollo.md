@@ -125,4 +125,5 @@ Las partes contratantes, con renuncia de su propio fuero o del que pudiera corre
 
 Y en prueba de conformidad ambas partes firman el presente, por duplicado ejemplar y a un solo efecto en la fecha y lugar indicado.
 
-
+## **FIRMAS DE CONFORMIDAD DE LOS INVOLUCRADOS**
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/firmasdesarrolladoress.png)

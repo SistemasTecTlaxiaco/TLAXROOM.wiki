@@ -106,7 +106,7 @@ Personal: cada parte asume, a título exclusivo el carácter de patrono o empres
 
 Interlocutores válidos: para llevar a cabo las comunicaciones necesarias durante la ejecución del contrato se nombran como interlocutores válidos:
 
-IMAGENN
+![firmass](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/Firmasss.png)
 
 Efecto: El presente contrato surtirá efecto a partir de la fecha de su firma.
 

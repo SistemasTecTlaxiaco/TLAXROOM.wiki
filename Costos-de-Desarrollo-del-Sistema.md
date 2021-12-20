@@ -116,4 +116,63 @@ Ilustración 17 tiempo y presupuesto del proyecto
 ## 11.	Se muestra el documento competo 
 
 Ilustración 18 vista de costos completa
+# Implementación de WorkFlows Git Actions en GitHub
+## 1.	Para implementar esta herramienta nos ubicamos en nuestro repositorio como se muestra a continuación.
+ 
+Ilustración 19Repositorio Tlaxroom
+## 2.	Una vez ubicados en nuestro repositorio nos dirigimos a Settings/Secrets y finalmente damos clic en el botón New Repository Secrets.
+ 
+Ilustración 20: Creando Nuevo Secreto.
+
+
+
+
+
+## 3.	Posteriormente crearemos un nuevo secrets, y como valor asignaremos el Heroku api key. Donde HEROKU_API_KEY hace referencia a la variable de entorno que tenemos en nuestro contexto que nos permitirá acceder a nuestra cuenta Heroku.
+ 
+Ilustración 21: Misterio HEROKU_API_KEY
+## 4.	Ahora buscaremos la contraseña de HEROKU_API_KEY en nuestra cuenta de Heroku. Para ello iniciamos sesión, damo clic sobre el botón de nuestro perfil para dirigirnos a Account Settings.
+ 
+Ilustración 22: Obteniendo Heroku_api_key.
+## 5.	Deslizamos la barra de desplazamiento y nos aparecerá una sección de API Key, daremos clic en reval (Revelar) y copiamos la clave que utilizaremos a continuación.
+ 
+Ilustración 23: Copiando clave de acceso.
+## 6.	Una vez copiada la clave, la pegamos en el campo valor de nuestro New Secrets en GitHub. Damos clic en agregar secreto, para crearlo.
+ 
+Ilustración 24: Guardando clave
+
+
+## 7.	Al finalizar observaremos que ya hemos creado nuestra clave la cual nos permitirá el acceso a nuestra cuenta de Heroku.
+##  
+Ilustración 25: Nuevo secreto creado.
+## 8.	Ahora crearemos un nuevo flujo de trabajo en GitHub Actions (Actions Workflows). Para ello nos dirigimos a nuestro repositorio local. Abriremos nuestro proyecto en un editor de código y creamos el siguiente directorio dentro de nuestro proyecto con el nombre .github/workflows/deploy.yml agregando el código que se observa en la imagen.
+##  
+Ilustración 26: Creando un workflow.
+
+
+## 9.	Actualizamos nuestro repositorio desde la terminal de Git. Con los siguientes comandos.
+### •	git status
+### •	git add.
+### •	git commit -m "agregando workflows”
+ 
+Ilustración 27: Actualizando repositorio.
+## 10.	Subimos los cambios, actualizamos nuestro repositorio. Y vemos que ya se creó una carpeta con nuestro workflow o flujo de trabajo.
+
+ 
+Ilustración 28: Actualizando repositorio TLAXROOM.
+
+## 11.	Para verificar que nuestro flujo de trabajo se haya creado correctamente, nos dirigimos a la pestaña Actions, donde veremos que se está ejecutando el nuevo workflow que hemos creado. 
+##  
+Ilustración 29actualizacion
+
+# Desplegamos aplicación y muestra el resultado
+ 
+Ilustración 30 actualización correcta
+
+
+
+# Flujo de trabajo con git 
+### El flujo de trabajo Git define un modelo de ramas estricto diseñado para las entregas de los proyectos, de tal forma que provee un área de trabajo robusta para la administración de proyectos (Wordprss, 2016)
+ 
+### Este flujo de trabajo asigna roles específicos a cada rama y define cómo y cuándo deben interactuar, utilizando un repositorio central como la vía de comunicación con los desarrolladores.
 

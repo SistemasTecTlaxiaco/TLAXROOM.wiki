@@ -55,25 +55,36 @@
 
 # Contenido 
 ## 1. Se realiza un análisis sobre los salarios que se trabajan y las acciones que realizan en la empresa bajo los costos que se maneja de acuerdo a la región y área que se desarrolla (SG)
- 
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/1%20Costo%20por%20estado.png)
+
 Ilustración 1Costos por estado
 
- 
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/2%20Salario%20por%20rol.png)
+
 Ilustración 2 Salario por rol
 
- 
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/3.salario.png)
+
 Ilustración 3 Salario por nivel de estudios
 
- 
+ ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/4%20por%20genero.png)
+
 Ilustración 4 Salario por genero
+
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/5%20por%20lenguaje.png)
+
  Ilustración 5slario por lenguaje de programación
 
 ## 2.Vine el costo aproximado por las personas que trabajaran en muestra empresa con características y función que desarrollaran (PMOinformatica, 2014)
-##  Ilustración 6 Salario de Dirección
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/6%20por%20direccion.jpg)
 
+ Ilustración 6 Salario de Dirección
+
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/7%20%20del%20tester.jpg)
  
 Ilustración 7 Salario del Tester
  
+
 Ilustración 8 Salario de Diseñador de arquitectura
 Se muestra el costo total del personal que estará en la empresa trabajando
  

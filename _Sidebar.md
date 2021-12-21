@@ -41,12 +41,6 @@
 
 # **[Requisitos no Funcionales](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/REQUISITOS-NO-FUNCIONALES)**
 
-
-# **[Diagrama de Clases](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DIAGRAMA-DE-CLASES)**
-
-
-# **[Diagrama de Secuencia](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DIAGRAMAS-DE-SECUENCIA)**
-
 # **[Matriz de Rastreabilidad](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Matriz-de-Trazabilidad)**
 # [**Contrato de inicio de lanzamiento de proyecto**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Contrato-de-lanzamiento-del-equipo-de-desarrollo)
 # [**Planeación**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Planeaci%C3%B3n)
@@ -59,10 +53,23 @@
 # [Rol y Perfil Del Equipo De Desarrollo](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Rol-Y-Perfil-Del-Equipo-De-Desarrollo)
 # **[Producto DRA](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DRA)**
 # [**Vistas de Casos de Usos**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/CASOS-DE-USO)
+
+# **[Diagrama de Clases](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DIAGRAMA-DE-CLASES)**
+
+# **[Diagrama de Secuencia](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DIAGRAMAS-DE-SECUENCIA)**
+# [**Vistas de Proceso**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DIAGRAMAS-DE-SECUENCIA)
+# [**Vistas De Implementación**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Vistas-de-Implementaci%C3%B3n)
+# [**Gestión de Repositorios Servidor de producción**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Gesti%C3%B3n-De-Repositorio-de-un-Servidor)
+# [Metodología de desarrollo](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Metodolog%C3%ADa-de-desarrollo)
+
+# [**Metodología de desarrollo Ejecución**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Metodolog%C3%ADa-de-desarrollo-Ejecuci%C3%B3n)
+
 # **[Producto DRS](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DRS)**
 
 # **[Sprint 1](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/FRONT-END#sprint-1-dise%C3%B1o-codificaci%C3%B3n-y-validaci%C3%B3n-del-login-del-sistema)**
 # **[Sprint 2](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/FRONT-END#sprint-2-configuraci%C3%B3n-de-ambiente-remoto-github-y-heroku)**
 # **[Sprint 3](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/BACK-END#sprint-1-dise%C3%B1o-codificaci%C3%B3n-y-validaci%C3%B3n-del-login-del-sistema)**
 # **[Sprint 4](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/BACK-END#sprint-2-configuraci%C3%B3n-de-ambiente-remoto-github-y-heroku)**
-# **[Sprint 5](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/SPRINT-5)**
+# [**Conclusión**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Conclusi%C3%B3n)
+# [**Anexos Cierre**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Contrato-de-lanzamiento-del-equipo-de-desarrollo)
+# [Acrónimos](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Acr%C3%B3nimos)

@@ -6,6 +6,8 @@
 
 # [**Portada**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Portada)
 
+***
+# **[Producto DRS](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DRS)**
 
 # [**Índice**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/%C3%8DNDICE)
 # [**Lista de Figuras**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/LISTA-DE-FIGURAS)
@@ -63,8 +65,6 @@
 # [Metodología de desarrollo](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Metodolog%C3%ADa-de-desarrollo)
 
 # [**Metodología de desarrollo Ejecución**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Metodolog%C3%ADa-de-desarrollo-Ejecuci%C3%B3n)
-
-# **[Producto DRS](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DRS)**
 
 # **[Sprint 1](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/FRONT-END#sprint-1-dise%C3%B1o-codificaci%C3%B3n-y-validaci%C3%B3n-del-login-del-sistema)**
 # **[Sprint 2](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/FRONT-END#sprint-2-configuraci%C3%B3n-de-ambiente-remoto-github-y-heroku)**

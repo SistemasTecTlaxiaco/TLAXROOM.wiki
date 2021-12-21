@@ -1,0 +1,4 @@
+Tlaxroom es un proyecto que pretende reunir en una sola plataforma todos los anuncios e información referente al arrendamiento de casas, departamentos o cuartos, para facilitar la búsqueda de un hogar, así mismo ofrece una búsqueda con filtros para encontrar el hogar de acuerdo a las necesidades de cada cliente ya sean por el costo de la mensualidad, lugar u otras características. 
+Tlaxroom también ofrece un modulo como administradores para los Arrendadores o dueños de casas o cuartos en renta permitiendo gestionar y administrar sus rentas, generar contratos para cuando un nuevo inquilino rente su propiedad.
+Esta plataforma web está desplegada en un dominio al cual ambos clientas puedan acceder a él sin dificultades.
+El código, la base de datos y la documentación de la misma se encuentra alojado en este repositorio y en la wiki del mismo.

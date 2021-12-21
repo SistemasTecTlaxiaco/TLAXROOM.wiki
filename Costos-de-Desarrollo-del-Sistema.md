@@ -10,36 +10,36 @@
 
 
 # Lista de figuras
-### Ilustración 1----------Costos por estado	
-### Ilustración 2----------Salario por rol	
-### Ilustración 3----------Salario por nivel de estudios	
-### Ilustración 4----------Salario por genero	
-### Ilustración 5----------Salario por lenguaje de programación	
-### Ilustración 6----------Salario de Dirección	
-### Ilustración 7----------Salario del Tester	
-### Ilustración 8----------Salario de Diseñador de arquitectura	
-### Ilustración Ilustración  9----------total de salario de trabajadores	
-### Ilustración 10---------Gasto en general	
-### Ilustración 11---------Nombre del proyecto y nombre de líder	
-### Ilustración 12---------vista de Sprint 0	
-### Ilustración 13---------vista de Sprint 1	
-### Ilustración 14---------vista de Sprint 2	
-### Ilustración 15---------vista de Sprint 3	
-### Ilustración 16---------Vista de Sprint 4	
-### Ilustración 17---------tiempo y presupuesto del proyecto	
-### Ilustración 18---------vista de costos completa	
-### Ilustración 19---------Repositorio Tlaxroom	
-### Ilustración 20---------Creando Nuevo Secreto.	
-### Ilustración 21---------Misterio HEROKU_API_KEY	
-### Ilustración 22---------Obteniendo Heroku_api_key.	
-### Ilustración 23---------Copiando clave de acceso.	
-### Ilustración 24---------Guardando clave	
-### Ilustración 25---------Nuevo secreto creado.	
-### Ilustración 26---------Creando un workflow.	
-### Ilustración 27---------Actualizando repositorio.
-### Ilustración 28---------Actualizando repositorio TLAXROOM.
-### Ilustración 29---------Actualizacion	
-### Ilustración 30---------Actulizacion correcta
+Ilustración 1----------Costos por estado	
+Ilustración 2----------Salario por rol	
+Ilustración 3----------Salario por nivel de estudios	
+Ilustración 4----------Salario por genero	
+Ilustración 5----------Salario por lenguaje de programación	
+Ilustración 6----------Salario de Dirección	
+Ilustración 7----------Salario del Tester	
+Ilustración 8----------Salario de Diseñador de arquitectura	
+Ilustración Ilustración  9----------total de salario de trabajadores	
+Ilustración 10---------Gasto en general	
+Ilustración 11---------Nombre del proyecto y nombre de líder	
+Ilustración 12---------vista de Sprint 0	
+Ilustración 13---------vista de Sprint 1	
+Ilustración 14---------vista de Sprint 2	
+Ilustración 15---------vista de Sprint 3	
+Ilustración 16---------Vista de Sprint 4	
+Ilustración 17---------tiempo y presupuesto del proyecto	
+Ilustración 18---------vista de costos completa	
+Ilustración 19---------Repositorio Tlaxroom	
+Ilustración 20---------Creando Nuevo Secreto.	
+Ilustración 21---------Misterio HEROKU_API_KEY	
+Ilustración 22---------Obteniendo Heroku_api_key.	
+Ilustración 23---------Copiando clave de acceso.	
+Ilustración 24---------Guardando clave	
+Ilustración 25---------Nuevo secreto creado.	
+Ilustración 26---------Creando un workflow.	
+Ilustración 27---------Actualizando repositorio.
+Ilustración 28---------Actualizando repositorio TLAXROOM.
+Ilustración 29---------Actualizacion	
+Ilustración 30---------Actulizacion correcta
 
 	
 

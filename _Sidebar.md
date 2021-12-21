@@ -23,9 +23,9 @@
 
 # [**Objetivos del Sistema**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/7.-_-OBJETIVOS-DEL-SISTEMA)
 
-[Contrato De Lanzamiento Del Equipo De Desarrollo](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Contrato-de-lanzamiento-del-equipo-de-desarrollo)
+# [**Contrato De Lanzamiento Del Equipo De Desarrollo**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Contrato-de-lanzamiento-del-equipo-de-desarrollo)
 
-[Catálogo de Requisitos del Sistema](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Cat%C3%A1logo-de-Requisitos-del-Sistema)
+# [**Catálogo de Requisitos del Sistema**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Cat%C3%A1logo-de-Requisitos-del-Sistema)
 
 # [Requisitos de Almacenamiento de información](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/REQUISITOS-DE-INFORMACI%C3%93N)
 
@@ -33,12 +33,11 @@
 # **[Requisitos Funcionales](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/REQUISITOS-FUNCIONALES)**
 
 
+# **[Diagramas De Casos De Uso](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/CASOS-DE-USO)**
 
 # **[Definición de Actores](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DEFINICION-DE-ACTORES)**
 
-
-# **[Casos de Uso](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/CASOS-DE-USO)**
-
+# [**Casos De Uso Del Sistema**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Casos-De-Usos-Del-Sistema)
 
 # **[Requisitos no Funcionales](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/REQUISITOS-NO-FUNCIONALES)**
 
@@ -49,9 +48,19 @@
 # **[Diagrama de Secuencia](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DIAGRAMAS-DE-SECUENCIA)**
 
 # **[Matriz de Rastreabilidad](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Matriz-de-Trazabilidad)**
-# **[DRA](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DRA)**
-# **[DRS](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DRS)**
+# [**Contrato de inicio de lanzamiento de proyecto**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Contrato-de-lanzamiento-del-equipo-de-desarrollo)
+# [**Planeación**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Planeaci%C3%B3n)
+# [**Estructura De Desglose De Proyecto**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Estructura-De-Desglose-De-Proyecto)
+# [**Diagrama De Actividades De Gantt**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DIAGRAMA-DE-ACTIVIDADES-DE--GANTT) 
+# [**Plan de Calidad**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Plan-De-Calidad)
+# [**Tareas Del Plan De Calidad**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/TAREAS-DEL-PLAN-DE-CALIDAD)
 # **[TEST CASE(Test Link)](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/TEST-CASE(Test-Link))**
+# [**Costos De Desarrollo Del Proyecto**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Costos-de-Desarrollo-del-Sistema)
+# [Rol y Perfil Del Equipo De Desarrollo](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Rol-Y-Perfil-Del-Equipo-De-Desarrollo)
+# **[Producto DRA](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DRA)**
+# [**Vistas de Casos de Usos**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/CASOS-DE-USO)
+# **[Producto DRS](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/DRS)**
+
 # **[Sprint 1](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/FRONT-END#sprint-1-dise%C3%B1o-codificaci%C3%B3n-y-validaci%C3%B3n-del-login-del-sistema)**
 # **[Sprint 2](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/FRONT-END#sprint-2-configuraci%C3%B3n-de-ambiente-remoto-github-y-heroku)**
 # **[Sprint 3](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/BACK-END#sprint-1-dise%C3%B1o-codificaci%C3%B3n-y-validaci%C3%B3n-del-login-del-sistema)**

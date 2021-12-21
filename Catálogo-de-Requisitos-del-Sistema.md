@@ -1,0 +1,1 @@
+![catalogo](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/requisitos_architect.PNG)

@@ -18,7 +18,7 @@
 ### Ilustración 6----------Salario de Dirección	
 ### Ilustración 7----------Salario del Tester	
 ### Ilustración 8----------Salario de Diseñador de arquitectura	
-### Ilustración 9----------total de salario de trabajadores	
+
 ### Ilustración 10---------Gasto en general	
 ### Ilustración 11---------Nombre del proyecto y nombre de líder	
 ### Ilustración 12---------vista de Sprint 0	

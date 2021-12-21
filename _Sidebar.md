@@ -19,12 +19,15 @@
 
 # [**Participantes del proyecto**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/6.-PARTICIPANTES-DEL-PROYECTO)
 
+# [Descripción Del sistema Actual](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Descripci%C3%B3n-De-Sistema-Actual)
 
 # [**Objetivos del Sistema**](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/7.-_-OBJETIVOS-DEL-SISTEMA)
 
-# [Contrato marco de desarrollo de software](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Contrato-de-lanzamiento-del-equipo-de-desarrollo)
+[Contrato De Lanzamiento Del Equipo De Desarrollo](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Contrato-de-lanzamiento-del-equipo-de-desarrollo)
 
-# [Requisitos de información](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/REQUISITOS-DE-INFORMACI%C3%93N)
+[Catálogo de Requisitos del Sistema](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/Cat%C3%A1logo-de-Requisitos-del-Sistema)
+
+# [Requisitos de Almacenamiento de información](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/REQUISITOS-DE-INFORMACI%C3%93N)
 
 
 # **[Requisitos Funcionales](https://github.com/SistemasTecTlaxiaco/TLAXROOM/wiki/REQUISITOS-FUNCIONALES)**

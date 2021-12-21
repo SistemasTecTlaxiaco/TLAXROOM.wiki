@@ -25,4 +25,4 @@ CATÁLOGOS DE CASOS DE USOS DEL SISTEMA
 
 ![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/casos%20de%20uso/C10.png)
 
-https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/casos%20de%20uso/C11.png
+![](https://github.com/SistemasTecTlaxiaco/TLAXROOM/blob/main/IMAGENES/casos%20de%20uso/C11.png)
